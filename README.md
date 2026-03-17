@@ -14,12 +14,19 @@ On my GitHub you'll find repos for some of the smaller side projects I'm working
 
 Follow me on [Instagram](https://instagram.com/liiam_dsouza) and [LinkedIn](https://www.linkedin.com/in/liiam-dsouza/) to see what I'm working on, check out my [website](https://liamdsouza.com), or send me a message if you'd like to chat.
 
+## 👨‍💻 Experience
+
+- Vice Chair @ ACS QLD Emerging Professionals Committee **[DEC 25 - PRESENT]**
+- Student Ambassador @ QUT Faculty of Engineering **[JUN 25 - PRESENT]**
+- Vice President & Co-Founder @ QUT AI & ML Society **[MAY - JUN 25]**
+- General Executive @ QUT Code Network **[OCT 23 - MAY 25]**
+
 ## 💻 Tech & Tools
 
 ### 🌐 Web Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,astro,tailwind,cloudflare&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,astro,react,tailwind,cloudflare&theme=dark" />
 </p>
 
 ---
