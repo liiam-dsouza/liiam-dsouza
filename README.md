@@ -16,11 +16,10 @@ Follow me on [Instagram](https://instagram.com/liiam_dsouza) and [LinkedIn](http
 
 ## 👨‍💻 Experience
 
-- Vice Chair @ ACS QLD Emerging Professionals Committee **[DEC 25 - PRESENT]**
-- Student Ambassador @ QUT Faculty of Engineering **[JUN 25 - PRESENT]**
-- Vice President & Co-Founder @ QUT AI & ML Society **[MAY - JUN 25]**
+- Vice Chair @ ACS QLD Emerging Professionals Committee **[DEC 2025 - PRESENT]**
+- Student Ambassador @ QUT Faculty of Engineering **[JUN 2025 - PRESENT]**
+- Vice President & Co-Founder @ QUT AI & ML Society **[MAY - JUN 2025]**
 - Chairman of the Executive Board @ Tech Industry Night **[MAR 2025 - PRESENT]**
-- General Executive @ QUT Code Network **[OCT 23 - MAY 25]**
 
 ## 💻 Tech & Tools
 
