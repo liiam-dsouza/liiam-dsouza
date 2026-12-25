@@ -4,7 +4,7 @@
 
 # Hi, I'm Liam 👋
 
-**I build things, break them, then explain what happened.**
+**I like hard problems, good people, and combining the two.**
 
 I'm a final-year software engineering student at QUT in Brisbane, working mostly with AI, the web and the occasional bit of hardware. I'm also Vice Chair of the ACS Queensland Emerging Professionals Committee and chair Tech Industry Night.
 
