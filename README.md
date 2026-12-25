@@ -1,54 +1,83 @@
-![Banner](/img/Socials_Banner.png)
+<a href="https://liamdsouza.com">
+  <img src="img/banner.png" width="100%" alt="Liam D'Souza. Educate and inspire with the power of technology.">
+</a>
 
-# 👋 Hi, I'm Liam D'Souza  
+# Hi, I'm Liam 👋
 
-**Student, Speaker, Tech Enthusiast** | Educate and inspire with the power of technology
+**I build things, break them, then explain what happened.**
 
----
+I'm a final-year software engineering student at QUT in Brisbane, working mostly with AI, the web and the occasional bit of hardware. I'm also Vice Chair of the ACS Queensland Emerging Professionals Committee and chair Tech Industry Night.
 
-## 👨‍💻 About Me
+**Currently building:** JARVIS (my own voice assistant), a rocket painted like a pencil, and a new website.
 
-Hello! I'm Liam D'Souza, a fourth-year software engineering student at the Queensland University of Technology. I have a strong interest in emerging technologies including AI and cyber security, And I'm most passionate about using technology to solve real-world problems and enjoy working on projects that combine innovation, collaboration and creative thinking to create meaningful impact.
+**[Website](https://liamdsouza.com)** · **[LinkedIn](https://www.linkedin.com/in/liiam-dsouza/)** · **[Instagram](https://instagram.com/liiam_dsouza)** · **[Email](mailto:hello@liamdsouza.com)**
 
-On my GitHub you'll find repos for some of the smaller side projects I'm working on, larger projects I've completed throughout my university studies, and materials for some of my talks and workshops that I run - covering topics like using the command line for beginners, and the future of artificial intelligence development with practical demos of LLMs, MCP and agentic AI using n8n.
+## Projects
 
-Follow me on [Instagram](https://instagram.com/liiam_dsouza) and [LinkedIn](https://www.linkedin.com/in/liiam-dsouza/) to see what I'm working on, check out my [website](https://liamdsouza.com), or send me a message if you'd like to chat.
+<table>
+  <tr>
+    <td width="104"><img src="img/penny.svg" width="80" alt=""></td>
+    <td>
+      <b>Penny</b><br>
+      An AI money coach that turns bank transactions into plain-English advice. Built in a Westpac hackathon, where I led a team of five.<br>
+      <code>TypeScript</code> <code>React</code> <code>Ollama</code> <code>Docker</code><br>
+      <a href="https://github.com/liiam-dsouza/westpac-penny">Code</a> · <a href="https://liamdsouza.com/projects/westpac-penny">Write-up</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="104"><img src="img/property-tycoon-rl.svg" width="80" alt=""></td>
+    <td>
+      <b>Property Tycoon RL</b><br>
+      A cloud platform for training AI agents to play a Monopoly-style board game. The best agent beats my hand-written bot 80% of the time.<br>
+      <code>Python</code> <code>FastAPI</code> <code>React</code> <code>AWS</code><br>
+      Code coming soon · <a href="https://liamdsouza.com/projects/property-tycoon-rl">Write-up</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="104"><img src="img/pawpedia.svg" width="80" alt=""></td>
+    <td>
+      <b>PawPedia</b><br>
+      A desktop app for managing your pets’ details and reminders. Built in a team of five, where I ran the repo, build and CI pipeline.<br>
+      <code>Java</code> <code>JavaFX</code> <code>SQLite</code> <code>GitHub Actions</code><br>
+      <a href="https://github.com/liiam-dsouza/PawPedia">Code</a> · <a href="https://liamdsouza.com/projects/pawpedia">Write-up</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="104"><img src="img/vscode.svg" width="80" alt=""></td>
+    <td>
+      <b>VS Code configuration</b><br>
+      My minimal VS Code setup, with the reason for every setting written down.<br>
+      <code>JSON</code> <code>CSS</code><br>
+      <a href="https://github.com/liiam-dsouza/visual-studio-code-configuration">Code</a> · <a href="https://liamdsouza.com/projects/visual-studio-code-configuration">Write-up</a>
+    </td>
+  </tr>
+</table>
 
-## 👨‍💻 Experience
+## Workshops and talks
 
-- Vice Chair @ ACS QLD Emerging Professionals Committee **[DEC 2025 - PRESENT]**
-- Student Ambassador @ QUT Faculty of Engineering **[JUN 2025 - PRESENT]**
-- Vice President & Co-Founder @ QUT AI & ML Society **[MAY - JUN 2025]**
-- Chairman of the Executive Board @ Tech Industry Night **[MAR 2025 - PRESENT]**
+- **[Build a Pokédex AI agent](https://liamdsouza.com/workshops/pokedex-agent):** a one-hour beginner workshop using n8n, with no coding needed.
+- **[Docker MCP Toolkit and n8n AI agents](https://liamdsouza.com/workshops/docker-n8n):** a two-hour, hands-on workshop on giving AI agents tools to work with.
+- **[Shaping Tomorrow's Intelligence](https://github.com/liiam-dsouza/shaping-tomorrows-intelligence):** materials from my AgentCon Brisbane talk on AI agents.
 
-## 💻 Tech & Tools
+## Tech stack
 
-### 🌐 Web Development
+**Languages**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,astro,react,tailwind,cloudflare&theme=dark" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,cs,matlab,html,css,bash,md&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,cs,matlab,html,css,bash,md&theme=light" alt="TypeScript, JavaScript, Python, Java, C, C++, C#, MATLAB, HTML, CSS, Bash and Markdown">
+</picture>
 
----
+**Web and cloud**
 
-### 🛠️ Tools & Workflow
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,tailwind,astro,nodejs,fastapi,docker,cloudflare,aws&theme=dark">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,astro,nodejs,fastapi,docker,cloudflare,aws&theme=light" alt="React, Tailwind CSS, Astro, Node.js, FastAPI, Docker, Cloudflare and AWS">
+</picture>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=bash,git,github,githubactions,nodejs,npm,pnpm,anaconda,docker,neovim,vscode,visualstudio&theme=dark" />
-</p>
+**Tools and platforms**
 
----
-
-### 🖥️ Languages
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,java,matlab,markdown&theme=dark" />
-</p>
-
----
-
-### ⚙️ Operating Systems
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=apple,linux,windows&theme=dark" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,npm,pnpm,anaconda,neovim,vscode,visualstudio,linux,apple,windows,raspberrypi&theme=dark">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,npm,pnpm,anaconda,neovim,vscode,visualstudio,linux,apple,windows,raspberrypi&theme=light" alt="Git, GitHub, GitHub Actions, npm, pnpm, Anaconda, Neovim, VS Code, Visual Studio, Linux, macOS, Windows and Raspberry Pi">
+</picture>
