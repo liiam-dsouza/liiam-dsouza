@@ -4,9 +4,11 @@
 
 # Hi, I'm Liam 👋
 
-**I like hard problems, good people, and combining the two.**
+**I build things, break them, then explain what happened.**
 
-I'm a final-year software engineering student at QUT in Brisbane, working mostly with AI, the web and the occasional bit of hardware. Currently chair of [Tech Industry Night](https://techindustrynight.com/), the largest student led industry networking event at QUT.
+I'm a final-year software engineering student at QUT in Brisbane, working mostly with AI, the web and the occasional bit of hardware. I also chair Tech Industry Night, a networking event run by 12 student clubs.
+
+**Currently building:** JARVIS (my own voice assistant), a rocket painted like a pencil, and a new website.
 
 **[Website](https://liamdsouza.com)** · **[LinkedIn](https://www.linkedin.com/in/liiam-dsouza/)** · **[Instagram](https://instagram.com/liiam_dsouza)** · **[Email](mailto:hello@liamdsouza.com)**
 
@@ -61,21 +63,18 @@ I'm a final-year software engineering student at QUT in Brisbane, working mostly
 
 **Languages**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,cs,matlab,html,css,bash,md&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,cs,matlab,html,css,bash,md&theme=light" alt="TypeScript, JavaScript, Python, Java, C, C++, C#, MATLAB, HTML, CSS, Bash and Markdown">
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,c,cpp,cs,matlab,html,css,bash,md&theme=dark" alt="TypeScript, JavaScript, Python, Java, C, C++, C#, MATLAB, HTML, CSS, Bash and Markdown">
+</p>
 
 **Web and cloud**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,tailwind,astro,nodejs,fastapi,docker,cloudflare,aws&theme=dark">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,astro,nodejs,fastapi,docker,cloudflare,aws&theme=light" alt="React, Tailwind CSS, Astro, Node.js, FastAPI, Docker, Cloudflare and AWS">
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind,astro,nodejs,fastapi,docker,cloudflare,aws&theme=dark" alt="React, Tailwind CSS, Astro, Node.js, FastAPI, Docker, Cloudflare and AWS">
+</p>
 
 **Tools and platforms**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,githubactions,npm,pnpm,anaconda,neovim,vscode,visualstudio,linux,apple,windows,raspberrypi&theme=dark">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,npm,pnpm,anaconda,neovim,vscode,visualstudio,linux,apple,windows,raspberrypi&theme=light" alt="Git, GitHub, GitHub Actions, npm, pnpm, Anaconda, Neovim, VS Code, Visual Studio, Linux, macOS, Windows and Raspberry Pi">
-</picture>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,npm,pnpm,anaconda,neovim,vscode,visualstudio,linux,apple,windows,raspberrypi&theme=dark" alt="Git, GitHub, GitHub Actions, npm, pnpm, Anaconda, Neovim, VS Code, Visual Studio, Linux, macOS, Windows and Raspberry Pi">
+</p>
