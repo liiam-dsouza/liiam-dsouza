@@ -6,9 +6,7 @@
 
 **I like hard problems, good people, and combining the two.**
 
-I'm a final-year software engineering student at QUT in Brisbane, working mostly with AI, the web and the occasional bit of hardware. I'm also Vice Chair of the ACS Queensland Emerging Professionals Committee and chair Tech Industry Night.
-
-**Currently building:** JARVIS (my own voice assistant), a rocket painted like a pencil, and a new website.
+I'm a final-year software engineering student at QUT in Brisbane, working mostly with AI, the web and the occasional bit of hardware. Currently chair of [Tech Industry Night](https://techindustrynight.com/), the largest student led industry networking event at QUT.
 
 **[Website](https://liamdsouza.com)** · **[LinkedIn](https://www.linkedin.com/in/liiam-dsouza/)** · **[Instagram](https://instagram.com/liiam_dsouza)** · **[Email](mailto:hello@liamdsouza.com)**
 
